@@ -2119,7 +2119,7 @@
         "url": "https://github.com/linq-lab/linq-alpha-plugin.git",
         "path": "plugins/linq-alpha",
         "ref": "main",
-        "sha": "bfb594b7ccca28dfdcbdb0a64673dfe2e819fd87"
+        "sha": "d4ac005e2962d0199479b817c105ab0cc5684bae"
       },
       "homepage": "https://www.linqalpha.com"
     },
