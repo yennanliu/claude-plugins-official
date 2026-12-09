@@ -71,7 +71,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/SalesforceAIResearch/agentforce-adlc.git",
-        "sha": "09bf1539d41f9ff355ba3eb5d05d4a75813423bb"
+        "sha": "d48178f06f56c5cf2e7d4dfbc42a2975b33e8a60"
       },
       "homepage": "https://github.com/SalesforceAIResearch/agentforce-adlc"
     },
