@@ -737,7 +737,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/catalystbyzoho/claude-plugin.git",
-        "sha": "9670b79d72fe4923cc845ca0414d009ef3684ccb"
+        "sha": "326a41da961c0c21ef5f86524bce05db142f0de2"
       },
       "homepage": "https://catalyst.zoho.com/"
     },
