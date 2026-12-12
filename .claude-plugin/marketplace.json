@@ -3580,7 +3580,7 @@
         "url": "https://github.com/goshippo/ai.git",
         "path": "providers/claude/plugin",
         "ref": "main",
-        "sha": "cf8e96532f243883ff84f6d4035e72884b46d132"
+        "sha": "f7976bca3fc8fcfcb599db3a5d985a88758b13f9"
       },
       "homepage": "https://docs.goshippo.com"
     },
