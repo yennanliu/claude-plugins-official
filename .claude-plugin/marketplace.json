@@ -615,7 +615,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/brightdata/skills.git",
-        "sha": "37503c1ba31056370323a9d5ba88dd003a280008"
+        "sha": "3cde7b99a0cc849665fe356170aced4498be0b12"
       },
       "homepage": "https://docs.brightdata.com"
     },
