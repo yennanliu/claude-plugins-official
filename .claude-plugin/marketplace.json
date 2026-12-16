@@ -2325,7 +2325,7 @@
         "url": "https://github.com/modelcontextprotocol/ext-apps.git",
         "path": "plugins/mcp-apps",
         "ref": "main",
-        "sha": "6d9bdc7babf275b759225aa722cbf5510c4c6021"
+        "sha": "2a15848abeb78889a39e8bdf49464847d32aeebe"
       },
       "homepage": "https://modelcontextprotocol.io"
     },
