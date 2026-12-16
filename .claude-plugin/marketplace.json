@@ -1767,7 +1767,7 @@
         "url": "https://github.com/greptileai/skills.git",
         "path": "plugins/greptile",
         "ref": "greptile--v1.3.1",
-        "sha": "4a13eb124ab175d018869fe7cc4d203e374571dc"
+        "sha": "3a8bb855b7df370e88f0bcc8e15f73e3fd81089b"
       },
       "homepage": "https://www.greptile.com/docs/mcp-v2/overview"
     },
